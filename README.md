@@ -21,5 +21,3 @@ Scheduled ELT pipeline on AWS: a public API lands in S3, is cleaned with PySpark
 
 English (C1), French (B2), Arabic (native)
 
-## Contact
-kazem.seblani@gmail.com
