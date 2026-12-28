@@ -13,6 +13,7 @@ I build and automate cloud data pipelines, design validated data models, and del
 ## Featured projects
 
 ### [aws-earthquake-data-pipeline](https://github.com/mirzakazem/aws-earthquake-data-pipeline)
+![CI](https://github.com/mirzakazem/aws-earthquake-data-pipeline/actions/workflows/ci.yml/badge.svg)
 Scheduled ELT pipeline on AWS: a public API lands in S3, is cleaned with PySpark on Glue, and is loaded into a Redshift star schema with automated data quality checks. Infrastructure as code with Terraform, tests and CI with GitHub Actions.
 
 `Python` `PySpark` `AWS Glue` `Redshift` `Terraform` `GitHub Actions`
