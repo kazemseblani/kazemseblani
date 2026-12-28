@@ -22,6 +22,13 @@ Analytics engineering on the City of Montréal's open 311 data (3.3M contacts). 
 
 `dbt` `DuckDB` `Power BI` `SQL` `GitHub Actions`
 
+### [BIXI Montréal lakehouse on Databricks](https://github.com/kazemseblani/bixi-databricks-lakehouse)
+![CI](https://github.com/kazemseblani/bixi-databricks-lakehouse/actions/workflows/ci.yml/badge.svg)
+
+Medallion pipeline (bronze, silver, gold) on Databricks Free Edition using BIXI open trip data. Auto Loader ingests raw CSVs incrementally into Delta tables in Unity Catalog. Silver applies typing, data quality rules, deduplication and a quarantine table for rejected rows. Gold is a star schema with integrity checks, orchestrated as a multi-task job, with a dashboard on top. The silver logic has pytest unit tests that run in GitHub Actions.
+
+`Databricks` `Delta Lake` `Unity Catalog` `Auto Loader` `PySpark` `SQL` `pytest` `GitHub Actions`
+
 ## Languages
 
 English (C1), French (B2), Arabic (native)
