@@ -18,6 +18,7 @@ Scheduled ELT pipeline on AWS: a public API lands in S3, is cleaned with PySpark
 `Python` `PySpark` `AWS Glue` `Redshift` `Terraform` `GitHub Actions`
 
 ### [montreal-311-dbt-powerbi](https://github.com/kazemseblani/montreal-311-dbt-powerbi)
+![CI](https://github.com/kazemseblani/montreal-311-dbt-powerbi/actions/workflows/ci.yml/badge.svg)
 Analytics engineering on the City of Montréal's open 311 data (3.3M contacts). A dbt project on DuckDB builds a tested star schema with two fact tables at different grains, seeds for reference mappings and a reconciliation test, with a Power BI report on top. CI runs the build on a synthetic sample, and the dbt docs are published on GitHub Pages.
 
 `dbt` `DuckDB` `Power BI` `SQL` `GitHub Actions`
