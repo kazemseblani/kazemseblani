@@ -5,9 +5,9 @@ I build and automate cloud data pipelines, design validated data models, and del
 
 ## Stack
 
-- **Cloud and data platforms:** Azure, Microsoft Fabric, AWS (Glue, S3, Redshift), Databricks
+- **Cloud and data platforms:** Azure, Microsoft Fabric, AWS (Glue, S3, Redshift), GCP (BigQuery), Databricks
 - **Languages:** SQL, Python (Pandas, PySpark)
-- **BI and visualization:** Power BI, Tableau, Qlik
+- **BI and visualization:** Power BI, Tableau, Looker Studio
 - **Orchestration and DevOps:** Apache NiFi, Airflow, Terraform, Git, CI/CD, Azure DevOps
 
 ## Featured projects
