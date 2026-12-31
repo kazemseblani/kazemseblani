@@ -31,6 +31,13 @@ Medallion pipeline (bronze, silver, gold) on Databricks Free Edition using BIXI 
 
 `Databricks` `Delta Lake` `Unity Catalog` `Auto Loader` `PySpark` `SQL` `pytest` `GitHub Actions`
 
+### [montreal-311-weather-bigquery](https://github.com/kazemseblani/montreal-311-weather-bigquery)
+![CI](https://github.com/kazemseblani/montreal-311-weather-bigquery/actions/workflows/ci.yml/badge.svg)
+
+Does weather drive demand for Montréal's 311 service? Python loaders bring 3.3M 311 contacts and five years of daily Open-Meteo weather into BigQuery, and dbt builds tested staging views and marts. A [Looker Studio dashboard](https://datastudio.google.com/reporting/b0d16203-b8f1-4f73-82db-8cb44be07021) shows the answer: total volume barely moves once season is removed, while specific services such as snow clearing and waste collection do react. pytest and `dbt parse` run in GitHub Actions.
+
+`BigQuery` `dbt` `Python` `SQL` `Looker Studio` `pytest` `GitHub Actions`
+
 ## Languages
 
 English (C1), French (B2), Arabic (native)
